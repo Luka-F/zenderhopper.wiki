@@ -7,8 +7,11 @@ Zenderhopper weet dan nog niet waar je luistert, en laat de frequenties van Amst
 **Waarom wisselt Shuffle niet precies op tijd?**
 Shuffle kapt geen nummers af. Is de wisseltijd om terwijl er een nummer speelt, dan wacht hij tot het uit is. Bij *Hierna* staat dan *Na dit nummer*. Langer dan acht minuten wacht hij nooit. Wil je meteen naar de volgende zender, druk dan zelf op Volgende.
 
+**Kan de radio vanzelf uitgaan als ik in slaap val?**
+Ja, met de slaaptimer. Tik op **⋯** naast de afspeelknop en kies na hoeveel minuten de radio uit moet: 15, 30, 45, 60 of 90. Op de plek van ⋯ staat dan een maantje dat laat zien hoeveel minuten er nog over zijn. Met de toets S gaat het ook: elke keer wordt de tijd langer, en na 90 minuten staat hij weer uit. Aan het eind wordt het geluid in een halve minuut zachter tot de radio uit is. Luisterde je in volledig scherm, dan mag je scherm daarna ook weer uit. Je kunt de slaaptimer ook vanaf je telefoon zetten, als je die als afstandsbediening gebruikt.
+
 **Waarom werkt het volume niet op mijn iPhone?**
-Op een iPhone mag een website het volume niet regelen. Het luidsprekerknopje zet het geluid daar uit en aan, en het volume regel je met de knoppen van je telefoon.
+Op een iPhone mag een website het volume niet regelen. Het luidsprekerknopje zet het geluid daar uit en aan (op een smalle telefoon vind je het onder ⋯), en het volume regel je met de knoppen van je telefoon.
 
 **Haalt Zenderhopper de reclame weg?**
 Nee. Je hoort precies wat de zender uitzendt, dus ook de reclame. Zenderhopper zet zelf geen reclame op de site.

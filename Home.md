@@ -8,6 +8,6 @@ Welkom bij de wiki van Zenderhopper. Hier lees je stap voor stap hoe je het mees
 
 **[[Een zender werkt niet]]**: wat je zelf kunt proberen, en hoe je het meldt.
 
-**[[Veelgestelde vragen]]**: over je locatie, het volume op een iPhone, reclame en je privacy.
+**[[Veelgestelde vragen]]**: over je locatie, de slaaptimer, het volume op een iPhone, reclame en je privacy.
 
 Een vraag die hier niet tussen staat? Stel hem bij [Discussies](https://github.com/Luka-F/zenderhopper/discussions).

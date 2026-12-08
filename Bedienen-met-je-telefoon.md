@@ -2,18 +2,24 @@ Speelt Zenderhopper op je computer of tv, dan kun je hem bedienen met je telefoo
 
 ## Koppelen
 
-1. Klik op de radio op het knopje met de **telefoon**, naast de afspeelknop. Er verschijnt een QR-code.
+1. Klik op de radio op **⋯** naast de afspeelknop en kies **Bedienen met je telefoon**. Er verschijnt een QR-code.
 2. Richt de camera van je telefoon op de code en open de link. Lukt scannen niet, dan kun je de link ook kopiëren en op je telefoon openen.
-3. Op je telefoon staat nu **Verbonden met de radio**. Je ziet wat er speelt, en je kunt spelen en pauzeren, naar de vorige of volgende zender gaan en het volume regelen.
+3. Op je telefoon staat nu **Verbonden met de radio**. Je ziet wat er speelt, en je kunt spelen en pauzeren, naar de vorige of volgende zender gaan, het volume regelen en de slaaptimer zetten.
 
 Het werkt via wifi en via 4G, zolang Zenderhopper op de radio openstaat. Je telefoon hoeft dus niet op hetzelfde netwerk te zitten. Tip: zet de pagina op het beginscherm van je telefoon, dan heb je hem altijd bij de hand.
 
 ## Op het vergrendelscherm
 
-Zet op je telefoon **Ook op het vergrendelscherm** aan. Dan staan spelen, pauze en vorige en volgende zender ook in het mediavenster van je telefoon, met de hoes en de titel, zonder dat je de telefoon hoeft te ontgrendelen.
+Tik op je telefoon op **Vergrendelscherm**, onder het volume, en zet **Ook op het vergrendelscherm** aan. Dan staan spelen, pauze en vorige en volgende zender ook in het mediavenster van je telefoon, met de hoes en de titel, zonder dat je de telefoon hoeft te ontgrendelen.
 
 De pagina speelt daarvoor een stil geluidje. Daardoor stopt ander geluid op je telefoon, en regelen de volumeknoppen van je telefoon de radio niet. Gebruik daarvoor de volumebalk op de pagina.
 
+## Slaaptimer
+
+Tik op je telefoon op **Slaaptimer**, onder het volume, en kies na hoeveel minuten de radio uit moet: 15, 30, 45, 60 of 90. Op de knop zie je daarna hoeveel minuten er nog over zijn. In de laatste halve minuut wordt de radio langzaam zachter, tot hij stil is. Bedenk je je, tik dan weer op de knop en kies **Uit**.
+
+Zie je de knop Slaaptimer niet, dan draait op de radio nog een oudere versie van Zenderhopper. Laad de pagina daar opnieuw.
+
 ## Koppeling stoppen
 
-Klik op de radio weer op het telefoonknopje en kies **Koppeling stoppen**. De oude QR-code en link werken dan niet meer. Wil je later weer koppelen, dan krijg je een nieuwe code.
+Klik op de radio weer op **⋯**, kies **Bedienen met je telefoon** en dan **Koppeling stoppen**. De oude QR-code en link werken dan niet meer. Wil je later weer koppelen, dan krijg je een nieuwe code.
