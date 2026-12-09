@@ -4,9 +4,15 @@ Speelt Zenderhopper op je computer of tv, dan kun je hem bedienen met je telefoo
 
 1. Klik op de radio op **⋯** naast de afspeelknop en kies **Bedienen met je telefoon**. Er verschijnt een QR-code.
 2. Richt de camera van je telefoon op de code en open de link. Lukt scannen niet, dan kun je de link ook kopiëren en op je telefoon openen.
-3. Op je telefoon staat nu **Verbonden met de radio**. Je ziet wat er speelt, en je kunt spelen en pauzeren, naar de vorige of volgende zender gaan, het volume regelen en de slaaptimer zetten.
+3. Op je telefoon staat nu **Verbonden met de radio**. Je ziet wat er speelt en wat er net speelde, en je kunt spelen en pauzeren, naar de vorige of volgende zender gaan, het volume regelen en de slaaptimer zetten.
 
 Het werkt via wifi en via 4G, zolang Zenderhopper op de radio openstaat. Je telefoon hoeft dus niet op hetzelfde netwerk te zitten. Tip: zet de pagina op het beginscherm van je telefoon, dan heb je hem altijd bij de hand.
+
+## Net gehoord
+
+Hoor je een nummer dat je wilt onthouden, tik dan op je telefoon op **Net gehoord**, onder het volume. Daar staan de nummers die op de radio speelden terwijl je luisterde, met de nieuwste bovenaan en per zender bij elkaar. Met de rode knop open je een nummer in Apple Music, met de groene in Spotify, meteen op je telefoon. Op je telefoon zie je de laatste nummers; de hele lijst staat op de radio, onder **⋯**.
+
+Zie je de knop Net gehoord niet, dan draait op de radio nog een oudere versie van Zenderhopper. Laad de pagina daar opnieuw.
 
 ## Op het vergrendelscherm
 

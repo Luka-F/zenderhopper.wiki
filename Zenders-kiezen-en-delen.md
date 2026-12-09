@@ -6,6 +6,10 @@ Bovenin kies je ook tussen **Nederland.FM** (69 zenders) en **Alle zenders** (10
 
 Staat je zender er niet tussen, typ dan zijn naam in het zoekveld. Zenderhopper zoekt dan ook in een open database met tienduizenden zenders van over de hele wereld. Heb je zelf het adres van een stream, dan voeg je die onderaan Zenders kiezen toe, bij **Meer**.
 
+## Beginnen met een kant-en-klare lijst
+
+Geen zin om alles zelf uit te zoeken? Bovenaan Zenders kiezen staan kant-en-klare lijsten, zoals Hits, Rock, Dance, Nederlandstalig, Terug in de tijd en Rustig. Tik op een lijst en kies **Vervangen** om Mijn lijst helemaal zo te maken, of **Toevoegen** om de zenders bij je eigen zenders te zetten. Een vergissing maak je daarna nog even ongedaan. Bij **Nieuws en sport** komt je eigen regionale omroep erbij, als je op de radio je plaats hebt gekozen. Op de kant **Internationaal** staan andere lijsten, zoals Alternatief en Ontdekken. Een vinkje op een lijst betekent dat Mijn lijst er nu precies zo uitziet; daarna kun je hem gewoon verder aanpassen.
+
 ## Kiezen wat Shuffle afwisselt
 
 In Shuffle wisselt de radio tussen de zenders in Mijn lijst die **in rotatie** staan. Elke zender in de lijst heeft daarvoor een schakelaartje. Zo kun je een zender in je lijst houden om hem af en toe zelf op te zetten, zonder dat Shuffle hem kiest.
